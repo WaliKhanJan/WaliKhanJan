@@ -28,7 +28,7 @@ I'm an AI/ML & Data engineer who works across the full spectrum — from wrangli
 
 📬 **How to Reach Me**
 
-- 💼 LinkedIn: [wali-muhammad-nasir](www.linkedin.com/in/wali-muhammad-nasir)
+- 💼 LinkedIn: [wali-muhammad-nasir](https://www.linkedin.com/in/wali-muhammad-nasir)
 - 📧 Email: walinasir.reachme@gmail.com
 
 ---
