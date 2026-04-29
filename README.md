@@ -22,7 +22,7 @@ I'm an AI/ML & Data engineer who works across the full spectrum — from wrangli
 `Python` `Machine Learning` `Deep Learning` `LangChain` `LangGraph` `RAG`
 
 **Data Engineering & Analysis**
-`SQL` `ETL Pipelines` `Pandas / NumPy` `Data Visualization` `EDA` `Vector Databases`
+`SQL` `ETL- ELT Pipelines``Data Warehousing` `Pandas / NumPy` `Data Visualization` `EDA` `Vector Databases`
 
 ---
 
