@@ -2,17 +2,17 @@
 
 💫 **About Me**
 
-I'm an AI/ML & Data engineer who works across the full spectrum — from wrangling raw data and building pipelines, to training models and deploying intelligent systems. I'm equally comfortable writing an ETL job as I am designing a generative AI workflow, and I enjoy connecting both worlds to build solutions that are end-to-end and production-ready.
+I'm a Data Scientist & Analyst with a strong interest in AI and Generative AI. My core focus is extracting insights from data — building analytical pipelines, developing predictive models, and turning raw data into decisions that matter. I bring in AI and GenAI techniques where they add real value, whether that's automating workflows or building smarter, more adaptive analytical tools.
 
 ---
 
 🛠️ **Tools I Work With**
 
-**AI / ML**
-`Python` `Machine Learning` `Deep Learning` `LangChain` `LangGraph` `RAG`
+**Data Science & Analytics**
+`Python` `SQL` `Pandas / NumPy` `EDA` `Statistical Analysis` `Machine Learning` `Data Visualization` `Tableau`
 
-**Data Engineering & Analysis**
-`SQL` `ETL- ELT Pipelines` `Data Warehousing` `Pandas / NumPy` `Data Visualization` `EDA` `Vector Databases`
+**AI / GenAI (Interest Area)**
+`LangChain` `LangGraph` `RAG` `Vector Databases` `Deep Learning`
 
 ---
 
